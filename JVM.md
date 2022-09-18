@@ -22,13 +22,14 @@ Java 는 OS에 종속적이지 않다는 특징을 가지고 있다. OS에 종�
 
 ✔️ JVM은 자바파일을 어떠한 OS에도 실행 시킬 수 있는 환경입니다. 
 
-자세히 말하면, 우리가 스프링이나 자바를 개발할 때 쓰는 파일은 .java 입니다. 하지만 java 파일은 개발자가 볼 수 있는 파일이고 실제로 os에서 읽는 코드는 기계어가 필요합니다. 
+자세히 말하면, 우리가 스프링이나 자바를 개발할 때 쓰는 파일은 .java(기계어) 입니다. 하지만 java 파일은 개발자가 볼 수 있는 파일이고 실제로 os에서 읽을 수 있는 바이트 코드가 필요합니다. 
 
 이러한, 자바의 바이트 코드는 class 파일인데, JVM은 컴파일러로 통해 변환된 class 파일을 OS에 실행시켜 우리가 리눅스, window 등의 어떠한 OS에서도 자바를 사용할 수 있게 합니다.
 
 JVM의 구조는 class 파일을 메모리(Runtime Data Area)에 저장하는 **Class Loader**, JVM 메모리 영역이라고 불리는 **Runtime Data Area**, 
 
 Runtime Data Area에 배치된 바이트 코드를 실행시키는 **Excution Engine** 그리고 불필요한 메모리를 정리하는 **가비지 컬렉션**이 있습니다.
+<br/>
 
 ### ❓ JVM의 구조에 대해서 설명하시오?
 
@@ -37,6 +38,22 @@ Runtime Data Area에 배치된 바이트 코드를 실행시키는 **Excution En
 JVM의 구조는 컴파일된 class 파일을 메모리(Runtime Data Area)에 저장하는 **Class Loader**, JVM 메모리 영역이라고 불리는 **Runtime Data Area**, 
 
 Runtime Data Area에 배치된 바이트 코드를 실행시키는 **Excution Engine** 그리고 불필요한 메모리를 정리하는 **가비지 컬렉션**이 있습니다.
+<br/>
+
+### ❓ 컴파일 VS 런타임 
+
+![image](https://user-images.githubusercontent.com/49789734/190882491-e8fef23c-a10a-47ef-a477-a2a17e6bace5.png)
+
+✔️ 예를들어 저희가 개발할 때 쓰는 java파일은 누구나 알아볼 수 있는 기계어입니다. 이러한 기계어를 JVM 등 어셈블리어(저수준 언어)로 변경하는 **컴파일**이라고 합니다. 그리고 정상적으로 컴파일 된 응용 프로그램이 실행 중일 때를 **런타임**이라고 합니다.
+
+
+💡 타입별 오류 구분
+
+- 컴파일 타임 구문 오류 (Systax Error), 타입 참조 오류 (Type Check Error)
+
+- 런타임 터암 오류 0 나누기 오류, 널 (Null) 참조 오류, 메모리 부족 오류
+
+<br/>
 
 
 ### ❓ JVM에서 클래스 로더 역할은?
@@ -45,6 +62,7 @@ Runtime Data Area에 배치된 바이트 코드를 실행시키는 **Excution En
 
 💡 [로딩,링크,초기화 상세](https://steady-coding.tistory.com/593)
 
+<br/>
 
 ### ❓ 자바 메모리 영역에 대해서 아시나요?
 
@@ -70,11 +88,17 @@ Runtime Data Area에 배치된 바이트 코드를 실행시키는 **Excution En
 
 💡 [영역별 역할 상세](https://steady-coding.tistory.com/305) 
 
+<br/>
+
 ### ❓ Excution Engine에 대해서 더 자세히 말씀해 주세요?
 
-✔️
+✔️ 실행 엔진은 JVM 메모리에 적재된 클래스(바이트 코드)들을 기계어로 변경하여 명령어 단위로 실행합니다. 즉, 바이트 코드를 운영체제에 맞게 해석해주는 역할을 수행합니다. 
+
+또한, 실행 엔진이 바이트 코드를 명령어 단위로 읽어서 수행하는데 JIT, 인터프리터 방식으로 두가지로 사용됩니다.
 
 💡 [JIT](https://github.com/no-in/tech-study/wiki/JIT), [인터프리터 컴파일러](https://github.com/no-in/tech-study/wiki/%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC)
+
+<br/>
 
 
 ### ❓ 가비지 컬랙션은 무엇인가요?
@@ -82,6 +106,8 @@ Runtime Data Area에 배치된 바이트 코드를 실행시키는 **Excution En
 ✔️
 
 💡 [가비지컬렉션](https://github.com/no-in/tech-study/wiki/%EA%B0%80%EB%B9%84%EC%A7%80%EC%BB%AC%EB%A0%89%EC%85%98)
+
+<br/>
 
 ## 📗 참고하면 좋은 자료 
 
