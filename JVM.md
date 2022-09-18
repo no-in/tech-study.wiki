@@ -18,34 +18,41 @@ Java 는 OS에 종속적이지 않다는 특징을 가지고 있다. OS에 종�
 
 ## 📌 관련 질문 
 
-❓ JVM이란 무엇인가요?
+### ❓ JVM이란 무엇인가요?
+
+✔️ JVM은 자바파일을 어떠한 OS에도 실행 시킬 수 있는 환경입니다. 
+
+자세히 말하면, 우리가 스프링이나 자바를 개발할때 쓰는 파일은 .java 입니다. 하지만 java 파일은 개발자가 볼 수 있는 파일이고 실제로 os에서 읽는 코드는 기계어가 필요합니다. 
+
+이러한, 자바의 바이트 코드는 class 파일인데, JVM은 컴파일러로 통해 변환된 class 파일을 OS에 실행 시켜 우리가 리눅스, window 등의 어떠한 OS에서도 자바를 사용할 수 있게 합니다.
+
+JVM의 구조는 class 파일을 메모리(Runtime Data Area)에 저장하는 **Class Loader**, JVM 메모리 영역이라고 불리는 **Runtime Data Area**, 
+
+Runtime Data Area에 배치된 바이트 코드를 실행 시키는 **Excution Engine **그리고 불필요한 메모리를 정리하는 **가비지 컬렉션**이 있습니다.
+
+### ❓ JVM의 구조에 대해서 설명하시오?
 
 ✔️
 
 
-❓ JVM의 구조에 대해서 설명하시오?
+### ❓ JVM에서 클래스 로더 역할은?
 
 ✔️
 
 
-❓ JVM에서 클래스 로더 역할은?
+### ❓ 자바 메모리 영역에 대해서 아시나요?
 
 ✔️
 
 
-❓ 자바 메모리 영역에 대해서 아시나요?
-
-✔️
-
-
-❓ Excution Engine은 무엇을 하나요?
+### ❓ Excution Engine은 무엇을 하나요?
 
 ✔️
 
 💡 [JIT](https://github.com/no-in/tech-study/wiki/JIT), [인터프리터 컴파일러](https://github.com/no-in/tech-study/wiki/%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC)
 
 
-❓ 가비지 컬랙션은 무엇인가요?
+### ❓ 가비지 컬랙션은 무엇인가요?
 
 ✔️
 
