@@ -19,7 +19,10 @@
 ## 📗 DB 
 
 ## 📗 JAVA 
-
+- [JVM](JVM)
+- [JVM](JVM)
+- [JVM](JVM)
+- [JVM](JVM)
 ## 📗 스프링 
 
 ## 📗 경험, 자료구조, 기타
