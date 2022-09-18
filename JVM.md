@@ -28,7 +28,7 @@ Java 는 OS에 종속적이지 않다는 특징을 가지고 있다. OS에 종�
 
 JVM의 구조는 class 파일을 메모리(Runtime Data Area)에 저장하는 **Class Loader**, JVM 메모리 영역이라고 불리는 **Runtime Data Area**, 
 
-Runtime Data Area에 배치된 바이트 코드를 실행 시키는 **Excution Engine **그리고 불필요한 메모리를 정리하는 **가비지 컬렉션**이 있습니다.
+Runtime Data Area에 배치된 바이트 코드를 실행 시키는 **Excution Engine** 그리고 불필요한 메모리를 정리하는 **가비지 컬렉션**이 있습니다.
 
 ### ❓ JVM의 구조에 대해서 설명하시오?
 
