@@ -16,6 +16,7 @@
 ## 📗 네트워크 
 - [MSA](MSA)
 - [TCP](TCP)
+- [Web Server vs WAS](WAS)
 ## 📗 DB 
 
 ## 📗 JAVA 
@@ -31,5 +32,10 @@
 ## 📗 스프링 
 
 ## 📗 경험, 자료구조, 기타
+
+- [Stack vs Queue](StackvsQueue)
+- [list map set 차이](list,map,set차이)
+- [array vs linked list3](arrayvslinked_list_3)
+- [스택을 구현한다고 했을 때 뭘로 구현하려는지](스택을구현한다고했을때뭘로구현하려는지)
 
 ## 📗 손코딩 
