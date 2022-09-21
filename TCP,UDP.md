@@ -29,13 +29,13 @@
 ***
 ## ❓3-way handshaking란
 * 연결하고자 하는 두 장치 간의 연결 확인 방식
-![](https://drive.google.com/file/d/11L5uoXW455IcyZ98x4uNluwgZaXoh0XV/view?usp=sharing)
+![그1](https://drive.google.com/file/d/11L5uoXW455IcyZ98x4uNluwgZaXoh0XV/view?usp=sharing)
 > [#1]Client -> Server : 내 말 들려?  
 > [#2]Server -> Client : 응 들려. 내 말은 들려?  
 > [#3]Client -> Server : 응 들려!  
 ## ❓4-way handshaking란
 * 두 장치 간의 해제 할 때 주고 받는 확인 방식
-![](https://drive.google.com/file/d/12OOXxRytVrTt3lTOOMEPiW6edOkCmyQI/view?usp=sharing)
+![그2](https://drive.google.com/file/d/12OOXxRytVrTt3lTOOMEPiW6edOkCmyQI/view?usp=sharing)
 > [#1]Client -> Server : 이게 마지막이야~. 이제 끝!  
 > [#2]Server -> Client : 알겠어. 잠시만  
 > [#3]Server -> Client : 다 받았어! 이제 끊을게~  
