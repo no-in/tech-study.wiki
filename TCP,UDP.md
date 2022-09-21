@@ -38,8 +38,8 @@
 * 두 장치 간의 해제 할 때 주고 받는 확인 방식
 > [#1]Client -> Server : 이게 마지막이야~. 이제 끝!  
 > [#2]Server -> Client : 알겠어. 잠시만  
-> [#3]Server -> Client : 다 받았어! 이제 끊을게~  
-> [#3]Client -> Server : 알겠어~    
+> [#1]Server -> Client : 다 받았어! 이제 끊을게~  
+> [#2]Client -> Server : 알겠어~    
 
 ## ❓혼잡 제어(Congestion Control) & 흐름 제어(Flow Control)란
 * 흐름제어는 데이터를 송신하는 곳과 수신하는 곳의 데이터 처리 속도를 조절하여 수신자의 버퍼 오버플로우를 방지하는 하는것입니다.
