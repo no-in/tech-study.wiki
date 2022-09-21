@@ -35,7 +35,7 @@ MVC는 애플리케이션을 크게 세 가지 역할로 구분합니다. 첫째
 
 
 ### ✔️ Spring MVC 동작 구조를 설명하시오.
-
+![](https://blog.kakaocdn.net/dn/sEIaK/btqCbhF1Yuk/cvjWwadOiTJKMYFk3Iwcbk/img.png)
 
 
 <br/>
