@@ -20,68 +20,6 @@ MVC는 애플리케이션을 크게 세 가지 역할로 구분합니다. 첫째
 
 ### ✔️ MVC, MVP, MVVM를 비교하시오.
 
-MVC(Model-View-Controller)
-
-- MVC는 애플리케이션을 Model, View, Controller로 나누어 설계한 디자인 패턴입니다.
-  
-- 동작방식
-  
-  - 사용자의 요청이 **Controller**에 들어옵니다.
-    
-  - Controller는 요청에 맞게 Model을 업데이트합니다.
-    
-  - Controller에서 업데이트된 Model을 나타내줄 View를 선택합니다.
-    
-  - View는 업데이트된 Model을 사용자에게 보여주기 위해 UI 데이터를 업데이트합니다.
-    
-- 단점
-  
-  - **View와 Model 사이의 의존성**이 높습니다.
-
-### MVP(Model-View-Presenter)
-
-- MVC의 단점을 보완하기 위한 디자인 패턴입니다. 인터페이스를 통해 통신하기 때문에 View와 Model 사이의 의존성이 사라집니다.
-  
-- 동작방식
-  
-  - 사용자의 요청이 View에 들어옵니다.
-    
-  - View는 Presenter에 데이터를 요청합니다.
-    
-  - Presenter는 Model에게 데이터를 요청합니다.
-    
-  - Model은 Presenter에게 요청받은 데이터를 응답합니다.
-    
-  - Presenter가 데이터를 가공하고 다시 View에게 응답합니다.
-    
-  - View는 Presenter로부터 데이터를 응답받고 UI를 갱신합니다.
-    
-- 단점
-  
-  - **View와 Presenter가 1:1 관계로 강한 의존성**을 가집니다.
-
-### MVVM(Model-View-ViewModel)
-
-- MVP의 단점을 보완하기 위한 디자인 패턴입니다. 데이터 바인딩으로 View와 ViewModel 사이의 의존성이 사라집니다.
-  
-- 동작방식
-  
-  - 사용자의 요청이 View에 들어옵니다.
-    
-  - View는 ViewModel에 사용자 요청을 전달합니다.
-    
-  - ViewModel은 Model에게 데이터를 요청합니다.
-    
-  - Model은 ViewModel에게 요청받은 데이터를 응답합니다.
-    
-  - ViewModel은 응답 받은 데이터를 가공하여 저장합니다.
-    
-  - View는 Data Binding을 이용해 UI를 갱신합니다.
-    
-- 단점
-  
-  - ViewModel 설계가 어렵습니다.
-
 
 <br/>
 
