@@ -33,7 +33,8 @@
 ## 📗 스프링 
 - [MVC](MVC)
 
-- [DI와 IoC](DI와 IoC)
+- [DI](DI)
+- [IoC](IoC)
 
 ## 📗 경험, 자료구조, 기타
 
