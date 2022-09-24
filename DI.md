@@ -6,16 +6,31 @@
 * 두 객체 간의 관계라는 관심사의 분리
 * 두 객체 간의 결합도를 낮춤
 * 객체의 유연성을 높임
-* 테스트 작성을 용이하게 함  
-![130887062-77eebc63-a9ba-4ee6-bbfb-cfd73ad8a90e](https://user-images.githubusercontent.com/64650583/192100338-05115f00-1f64-4730-b2fc-4eab13860db9.png)
+* 테스트 작성을 용이하게 함   
+<img src="https://user-images.githubusercontent.com/64650583/192100338-05115f00-1f64-4730-b2fc-4eab13860db9.png" width="1000" height="400" />
 
 
 ***
-## ❓ IoC Conatiner에 대해서는 알고 있나요?
-* Bean 즉, IoC Container에서 관리하는 객체의 생성과 관계설정, 사용, 제거 등의 전체 라이프 사이클을 관리해주는 작업을 하는 컨테이너
+## ❓ 필드 주입
+* SRP(단일 책임 원칙)의 원칙을 해칠 가능성이 높아진다.
+  * 간단한 사용법 아래 개수 제한 없이 무한정 추가하게 되고 Class가 많은 책임을 떠안게 된다
+* 의존성이 숨는다.
+  * 필드 주입의 경우에는 외부에서 해당 클래스가 어떤 의존성의 책임을 지고 있는지 알 수 없다.
+* DI 컨테이너의 결합성과 테스트 용이성
+  * DI 프레임워크의 핵심은 관리되는 Class가 DI Container에 의존성이 없어야 한다. 이는 DI Container가 필요한 의존성을 전달만 하면 그 이후엔 독립된 개체가 되어야 한다는 것이다.
+  * 독립된 개체가 되면 Test에서도 용이하다.
+  * 하지만 필드 주입은 DI Container에 의존성을 가지게 된다.
+* 불변성을 활용할 수 없다. 
+  * 필드 주입은 final을 선언할 수 없다.
 
-## ❓ Spring IoC Container의 Bean 등록 방법
-* xml 설정파일을 이용해서 Bean 등록, @Annotatation을 통해 Bean 등록
+## ❓ setter 주입
+* NullPointerException이 발생할 수 있다.
+  * 선택적 주입을 할 수 있기 때문에 클래스 인스턴스 생성 시에 의존성 주입을 해주지 않아도 생성이 된다. 이러한 상황에서 사용하면 NullPointerException이 발생한다.
 
-
-https://steady-coding.tistory.com/600
+## ❓ Constructor(생성자) 주입
+* NullPointerException의 발생을 막는다.
+  * 기존 Setter Injection의 단점을 보완한다. 생성시에 의존성 없이는 생성 불가능하기 때문에 일부러 null을 주입하지 않는 이상 발생하지 않는다.
+* 불변성을 활용할 수 있다.
+  * final로 선언 가능하다.
+* SRP(단일 책임 원칙)을 지킬 수 있도록 유도한다.
+  * 사용하기가 약간 불편하고 생성자의 코드가 길어짐을 느낄 수밖에 없게 되어 있다. 따라서 코드가 길어진다면 단일 책임 원칙을 다시 한번 생각하게 해 준다.
