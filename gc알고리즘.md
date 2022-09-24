@@ -117,6 +117,21 @@
 
 ## 📌 관련 질문 
 
+### ❓ GC 알고리즘을 설명해 주세요!, gc가 없어질 객체를 어떻게 찾나요? 
+
+### ❓ major, minor GC 설명해주세요 
+
+### ❓ JVM 힙영역 설명해주세요
+
+### ❓ 왜 Old 와 Young으로 나누었을까?
+
+### 📌 STOP THE WORLD 설명
+
+💡[GC에서stop the world하는이유](https://github.com/no-in/tech-study/wiki/GC%EC%97%90%EC%84%9Cstop-the-world%ED%95%98%EB%8A%94%EC%9D%B4%EC%9C%A0)
+
+### 📌 GC 방식 그리고 본인이 쓰고 있는 프로젝트의 GC 방식
+
+
 ### ❓ GC 튜닝을 물어보면?
 
 ✔️ 
@@ -143,21 +158,6 @@ Old 영역으로 넘어가는 객체 최소화 시키기, Major GC 시간 짧게
 <img width="894" alt="image" src="https://user-images.githubusercontent.com/49789734/192090333-dac4fb70-847e-4dcb-8414-031026fa710e.png">
 <img width="886" alt="image" src="https://user-images.githubusercontent.com/49789734/192090337-04f1a9e0-9c9f-4c05-8d9f-cc7f65afd760.png">
 
-### ❓ GC 알고리즘을 설명해 주세요!, gc가 없어질 객체를 어떻게 찾나요? 
-
-### ❓ major, minor GC 설명해주세요 
-
-### ❓ JVM 힙영역 설명해주세요
-
-### ❓ 왜 Old 와 Young으로 나누었을까?
-
-### 📌 STOP THE WORLD 설명
-
-💡[GC에서stop the world하는이유](https://github.com/no-in/tech-study/wiki/GC%EC%97%90%EC%84%9Cstop-the-world%ED%95%98%EB%8A%94%EC%9D%B4%EC%9C%A0)
-
-### 📌 GC 방식 그리고 본인이 쓰고 있는 프로젝트의 GC 방식
-
-### 📌 GC 튜닝 경험
 
 
 ## 💡 출처: 참고자료
