@@ -36,7 +36,11 @@ N : Number       <N>
 * 제네릭 메서드는 데이터 타입 때문에 메서드를 오버로드 해야 하는 문제를 해결하는 기법이다
 * 코드의 재사용성이 높아지며, object타입에 비해 안전한 코드를 작성할 수 있다.
 ```java
-public <T> Box<T> boxing(T t) {....}
+public <T> Box<T> boxing(T t){
+    Box<T> box = new Box<T>();
+    box.setT(t);
+    return box;
+} 
 //리턴타입 변수 = <구체적타입> 메소드명(매개 값);
 //리턴타입 변수 = 메소드명(매개값);
 Box<Integer> box = <Integer> boxing(100);
