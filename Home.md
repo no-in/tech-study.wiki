@@ -14,7 +14,7 @@
 
 
 ## 📗 네트워크 
-- [HTTP 구조](HTTP구조)
+- [HTTP 프로토콜](HTTP프로토콜)
 - [MSA](MSA)
 - [TCP,UDP](TCP,UDP)
 - [Web Server vs WAS](WAS)
