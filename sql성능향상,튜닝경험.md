@@ -9,3 +9,5 @@
 - ALias 사용 SELECT * FROM TB_ORDER A 옵티마이저 실수 방지
 - 단순 셀랙트는 (With/NO LOCK)
 - IN EXISTS JOIN (이건 IN이 느리다고 하는데 실험에 따라 다른듯)
+- SELECT * FROM user WHERE 1=1
+- ncode = '001' 보다는 ncode <> '001' 을 쓰자!
