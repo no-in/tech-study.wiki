@@ -36,6 +36,13 @@ N : Number       <N>
 * 제네릭 메서드는 데이터 타입 때문에 메서드를 오버로드 해야 하는 문제를 해결하는 기법이다
 * 코드의 재사용성이 높아지며, object타입에 비해 안전한 코드를 작성할 수 있다.
 ```java
+public <T> Box<T> boxing(T t) {....}
+//리턴타입 변수 = <구체적타입> 메소드명(매개 값);
+//리턴타입 변수 = 메소드명(매개값);
+Box<Integer> box = <Integer> boxing(100);
+Box<Integer> box = boxing(100);
+```
+```java
 public class CoffeeMachine {
 
     public <T> Coffee makeCoffee(T capsule) {
@@ -50,3 +57,25 @@ coffeeMachine.<Colombian>makeCoffee(capsule);
 coffeeMachine.makeCoffee(capsule); 
 ```
 ❓ 제한된 타입 파라미터
+```java
+Class Util2 {       //┌─▶ Number 포함 Number를 상속받은 짜식들 모두 가능
+  public static <T extends Number> int compare(T t1, T t2) {
+    double v1 = t1.doubleValue();
+    double v2 = t2.doubleValue();
+
+    return Double.compare(v1, v2);
+  }
+}
+public class T04_GenericMethod {
+  public static void main(String[] args) {
+
+    int result1 = Util2.compare(10, 20); // AutoBoxing(Integer)
+    System.out.println(result1); // -1
+
+    int result2 = Util2.compare(3.14, 3);
+    System.out.println(result2); // 1
+    
+    //Util2.compare("C", "JAVA"); // String은 Number의 자손이 아니기때문에 에러
+  }
+}
+```
