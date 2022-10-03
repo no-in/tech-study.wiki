@@ -22,6 +22,7 @@ public Interface InterfaceName <T> { ... }
 
 // 제네릭 타입을 두 개 이상 사용하는 경우
 public class MultiGeneric <K, V> { ... }
+
 //  심볼릭
 T : Object       <T>
 E : Element      <E>
