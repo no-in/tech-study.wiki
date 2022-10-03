@@ -12,7 +12,7 @@
 * 클래스나 메소드 내부에서 사용되는 객체의 타입 안정성을 높일 수 있습니다
 * 반환값에 대한 타입 변환 및 타입 검사에 들어가는 노력을 줄일 수 있습니다.
 
-### Use Generic?
+### Use Generic
 ```java
 // 클래스
 public class ClassName <T> { ... }
@@ -20,7 +20,7 @@ public class ClassName <T> { ... }
 // 인터페이스
 public Interface InterfaceName <T> { ... }
 
-// 제네릭 타입을 두 개 이상 사용하는 경우
+// 제네릭 타입을 두 개 이상 사용하는 경우(멀티 타입 파라미터)
 public class MultiGeneric <K, V> { ... }
 
 //  심볼릭
@@ -31,4 +31,5 @@ V : Value        <V>
 N : Number       <N>
 ```
 ---------
-❓각 자료구조들의 특징, 비교, 원리
+❓ 제너릭 메소드
+❓ 제한된 타입 파라미터
