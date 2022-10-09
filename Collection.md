@@ -11,7 +11,7 @@
 * 데이터를 검색하는 과정에서 시간을 단축 시킬 수 있다.
 * 객체를 저장할 수 있다.
 
-![collection01](https://user-images.githubusercontent.com/64650583/193042793-0730cb7e-6800-4d7d-a432-bddd35012a14.png)
+![collection01](https://user-images.githubusercontent.com/64650583/194758822-d6db426f-ed79-45bb-92e6-126a4e9a0b25.png)
 ---------
 ❓각 자료구조들의 특징, 비교, 원리
 스택을 만들껀데~ 배열로만들건지? 리스트로만들건지?
