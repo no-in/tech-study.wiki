@@ -16,4 +16,5 @@
 * < ? > : 전체 => 전체 타입 가능
 * <? extends 상위타입 A > : 상한선 => A 자식클래스까지만 가능
 * < ? super 하위 타입 B > : 하한선 => B 조상클래스만 가능
-https://velog.io/@eversong/Java-Generic-WildCard%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C
+
+💡 [참조](https://velog.io/@eversong/Java-Generic-WildCard%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C)
