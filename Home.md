@@ -44,6 +44,7 @@
 - [== 와 equals의 차이](==와equals의차이)
 - [Collection](Collection)
 - [Generic](Generic)
+- [Wildcard](Wildcard)
 ## 📗 스프링 
 - [MVC](MVC)
 - [DI](DI)
