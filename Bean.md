@@ -20,3 +20,4 @@
     * xml설정파일에 빈을 직접 등록하는 방법.(xml이외에 파일도 있음)
 * ### componext-scan(xml)
     * xml내에 componetn-scan을 할 패키지를 선언 후 패키지 각각 클래스에 어노테이션을 붙여서 빈을 등록한다.  
+🔆참초(https://wordbe.tistory.com/entry/Spring-IoC-%EB%B9%88-%EB%93%B1%EB%A1%9D-%EB%B0%A9%EB%B2%95-5%EA%B0%80%EC%A7%80)
