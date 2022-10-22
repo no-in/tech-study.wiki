@@ -50,6 +50,7 @@
 - [MVC](MVC)
 - [DI](DI)
 - [IoC](IoC)
+- [Bean](Bean)
 
 ## 📗 경험, 자료구조, 기타
 
