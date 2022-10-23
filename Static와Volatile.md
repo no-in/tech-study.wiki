@@ -13,4 +13,4 @@
 
 ### Static vs Volatile
 * Even if you access a static value through multiple threads, each thread can have its local cached copy! 
-![volatilevsstaticinjava](https://user-images.githubusercontent.com/64650583/197384618-28e0c792-ea9f-4d06-9344-4e07011562c7.png)
+
