@@ -11,5 +11,6 @@
 * 만일 여러 Thread가 Write 하는 상황이라면 `synchronized`를 사용하여 원자성(atomic)을 보장해야 합니다.
 ![](https://i.imgur.com/FyT94FM.png)
 
-### Static vs 
+### Static vs Volatile
 * Even if you access a static value through multiple threads, each thread can have its local cached copy! 
+![volatilevsstaticinjava](https://user-images.githubusercontent.com/64650583/197384618-28e0c792-ea9f-4d06-9344-4e07011562c7.png)
