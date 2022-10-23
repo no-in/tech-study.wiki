@@ -59,5 +59,7 @@
 - [list map set 차이](list,map,set차이)
 - [array vs linked list3](arrayvslinked_list_3)
 - [스택을 구현한다고 했을 때 뭘로 구현하려는지](스택을구현한다고했을때뭘로구현하려는지)
+- [JWT](JWT)
+- [호이스팅](호이스팅)
 
 ## 📗 손코딩 
