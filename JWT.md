@@ -1,3 +1,5 @@
+# JWT
+
 ### 인증과 인가
 
 - 인증: 사용자가 누구인지 확인하는 절차, 회원가입하고 로그인하는 것
@@ -37,26 +39,10 @@
     - Statelessness & Scalability(무상태성 & 확장성): 서버에서 클라이언트 정보를 저장할 필요가 없고 토큰을 헤더에 추가만 하면 인증 절차가 완료됨
     - 안정성 : 암호화한 토큰을 사용하므로 암호화 키를 노출할 필요가 없음
 - 단점
-    - 토큰의 상태 관리가 어렵다 → 이를 해결하기 위해 Refresh Token, Access Token이 나옴
+    - 토큰 탈취 위험 → 이 위험을 최소화하기 위해 Refresh Token, Access Token이 나옴
 
 - Refresh Token, Access Token 원리
 
 ![](https://i.imgur.com/DZokQZ4.png)
 
-    - 클라이언트가 유저 로그인 요청
-    - 서버에서 유저 DB에서 유저 정보 확인하고 클라이언트에게 Access Token, Refresh Token 발급
-    - 서버의 DB에 Refresh Token 저장(일반적으로 유저 DB에 저장)
-    - 클라이언트는 Refresh Token을 Local Storage에 저장하고 Access Token을 헤더에 실어 요청
-    - 서버는 Access Token을 검증하여 이에 맞는 응답
-    - Access Token 만료된 경우
-        - 클라이언트에서 Access Token의 Payload를 통해 유효기간을 확인하고 만료되었다면 Refresh Token과 Access Token을 함께 보내며 재발급 요청
-        - 서버는 클라이언트가 보낸 Refresh Token과 유저 DB에 저장된 Refresh Token을 비교 확인하고 유효기간이 지나지 않았다면 새로운 Access Token을 재발급
-
-
-
 Access Token의 경우 수명을 매우 짧게 주고 Refresh Token의 경우 꽤 길게 보통 2주 정도로 준다. Refresh Token만 안전하게 관리된다면 이게 유효할 동안은 Access Token이 만료될 때마다 다시 로그인할 필요없이 새로 발급 받을 수 있다. 중간에 Access Token이 탈취당해도 오래 쓰지는 못할 것이므로 보완성이 좋다. 또한, 어떠한 사용자를 강제 로그아웃 시키려면 리프레시 토큰을 DB에서 지워 토큰 갱신이 되지 않게 하는 방법을 활용할 수도 있다.
-
-### HTTP 헤더에 토큰 값을 실는 방법
-
-axios config 객체 headers 안에 있는 Authrozation 속성에 토큰 값을 할당해 주면 된다.
-![](https://i.imgur.com/DFwUOwo.png)
