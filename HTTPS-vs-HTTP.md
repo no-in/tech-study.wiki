@@ -9,7 +9,7 @@
 <br>
 
 ### HTTPS
-- HyperText Protocol over Secure Socket Layer
+- HyperText Protocol over **Secure Socket Layer**
 - HTTP의 보안 문제를 해결하기 위해 등장함. HTTP의 보안이 강화된 버전
 - 443번 포트를 사용함
 - HTTP 프로토콜은 전송계층 TCP위에서 동작하는데, 여기서 HTTPS는 SSL이라는 보안계층이 TCP위에 올라가는 형태임. 즉, HTTPS는 SSL위에 HTTP를 얹어서 보안이 보장된 통신을 하는 프로토콜이며, 이러한 방식을 SSL암호화 통신이라고도 함.
