@@ -1,5 +1,3 @@
-# HTTPS vs HTTP
-
 ### HTTP
 - HyperText Protocol
 - 하이퍼텍스트를 교환하기 위한 통신규약
